@@ -1,0 +1,6 @@
+# Ignore the data directory to avoid committing csvs
+**data**
+
+# Ignore python artifacts
+**venv**
+**pycache**
